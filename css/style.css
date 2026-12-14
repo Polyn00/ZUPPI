@@ -1,3 +1,4 @@
+    /* 1. GLOBAL STYLES */
 :root {
     --background: #171321;
     --card: #282032;
@@ -39,6 +40,7 @@ button {
 }
 
 
+    /* 2. ANNOUNCEMENT BAR */
 .announcement-bar {
     background-color: var(--primary);
     color: var(--text);
@@ -47,6 +49,7 @@ button {
     font-size: 14px;
 }
 
+    /* 3. HEADER */
 .header {
     display: flex;
     align-items: center;
@@ -106,6 +109,14 @@ button {
     color: var(--accent);
 }
 
+.signin {
+    background-color: #7962E8;
+    color: var(--text);
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+    /* 4. HERO SECTION */
 .hero {
     display: flex;
     align-items: center;
@@ -168,7 +179,7 @@ button {
     background-position: center;
 }
 
-
+    /* 5. SHARED SECTION HEADINGS */
 .section-heading {
     text-align: center;
     margin-bottom: 40px;
@@ -186,7 +197,7 @@ button {
     margin-top: 8px;
 }
 
-
+	/* 6. CATEGORIES SECTION */
 .categories {
     padding: 80px 8%;
 }
@@ -226,7 +237,7 @@ button {
     font-size: 14px;
 }
 
-
+    /* 7. PRODUCTS SECTION */
 .products {
     padding: 80px 8%;
     background-color: var(--card);
@@ -280,7 +291,7 @@ button {
     background-color: #8B6BC0;
 }
 
-
+	/* 8. ABOUT SECTION */
 .about {
     padding: 80px 8%;
     text-align: center;
@@ -302,6 +313,7 @@ button {
 }
 
 
+    /* 9. NEWSLETTER SECTION */
 .newsletter {
     padding: 65px 8%;
     text-align: center;
@@ -345,28 +357,76 @@ button {
     color: var(--text);
 }
 
-.footer {
-    padding: 35px 8%;
+	/* 10. CONTACT SECTION */
+.contact {
+     padding: 40px 8%;
+    background-color: var(--background);
+}
+
+.contact-content {
+    max-width: 1150px;
+    margin: auto;
     text-align: center;
-    background-color: #100D18;
 }
 
-.footer h2 {
+.contact h2 {
     color: var(--accent);
-    letter-spacing: 3px;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 35px;
 }
 
-.footer-content p,
-.copyright {
-    color: var(--muted);
-    font-size: 14px;
+.contact h3 {
+    color: var(--accent);
+    font-size: 20px;
+    margin-bottom: 0;
 }
 
-.copyright {
-    margin-top: 20px;
+.contact-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
 }
 
+.contact-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    min-height: 160px;
+    padding: 18px 24px;
+    background-color: var(--card);
+    border: 1px solid var(--primary);
+    border-radius: 14px;
+    color: var(--text);
+    text-decoration: none;
+    transition: transform 0.3s ease,
+                background-color 0.3s ease;
+}
+.contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background-color: var(--primary);
+    color: var(--text);
+    border-radius: 12px;
+    font-weight: bold;
+}
 
+.contact-card:hover {
+    transform: translateY(-5px);
+    background-color: var(--primary);
+}
+
+@media (max-width: 600px) {
+    .contact-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+	/* 11. RESPONSIVE DESIGN */
 @media (max-width: 900px) {
     .header {
         justify-content: center;
